@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sira Collections | Boutique</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <header class="topbar">
+        <div class="container nav">
+          <div class="nav-left">
+            <div class="search">
+              <input id="searchInput" placeholder="Search jewelry" autocomplete="off" />
+            </div>
+            <nav class="nav-links">
+              <a class="nav-link" href="/index.html">Home</a>
+              <a class="nav-link" href="#products">Jewelry</a>
+              <a class="nav-link" href="/owner.html">Dashboard</a>
+            </nav>
+          </div>
+
+          <a class="brand" href="/index.html" style="justify-content:center;">
+            <div class="brand-title">Sira Collections</div>
+          </a>
+
+          <div class="nav-actions">
+            <a class="btn" href="/login.html">Login</a>
+            <button class="icon-btn" id="btnCart" type="button" title="Cart">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </button>
+            <button class="icon-btn" id="btnProfile" type="button" title="Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </button>
+            <button class="btn" id="btnGoOwner" type="button" style="display:none;">Owner Dashboard</button>
+            <button class="btn btn-emerald" id="btnLogout" type="button" style="display:none;">Logout</button>
+            <div id="navUser" class="brand-pill">Guest</div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-card">
+              <h1 class="h1">A quiet kind of luxury.</h1>
+              <p class="sub">Handpicked pieces in 22k Gold, Diamond, and signature materials—crafted for everyday elegance.</p>
+            </div>
+            <div class="hero-card">
+              <div class="section-head">
+                <h2 class="section-title">Your Boutique</h2>
+                <p class="section-note">Fetched live from MongoDB</p>
+              </div>
+              <div class="split">
+                <a class="btn btn-primary" href="#products">Shop Now</a>
+                <a class="btn" href="/login.html">Create account</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="products">
+          <div class="container">
+            <div class="section-head">
+              <h3 class="section-title">New Arrivals</h3>
+              <p class="section-note" id="productMeta">Loading…</p>
+            </div>
+
+            <div class="products-layout">
+              <aside class="sidebar">
+                <h4 class="sidebar-title">Categories</h4>
+                <ul class="side-list" id="categoryList"></ul>
+              </aside>
+
+              <div>
+                <div id="grid" class="grid"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="/shared.js"></script>
+    <script src="/boutique.js"></script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sira Collections | Login</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <header class="topbar">
+        <div class="container nav">
+          <div class="nav-left">
+            <div class="search">
+              <input placeholder="Search jewelry" autocomplete="off" disabled />
+            </div>
+            <nav class="nav-links">
+              <a class="nav-link" href="/index.html">Home</a>
+              <a class="nav-link" href="/index.html#products">Jewelry</a>
+              <a class="nav-link" href="/owner.html">Dashboard</a>
+            </nav>
+          </div>
+
+          <a class="brand" href="/index.html" style="justify-content:center;">
+            <div class="brand-title">Sira Collections</div>
+          </a>
+
+          <div class="nav-actions">
+            <button class="icon-btn" id="btnCart" type="button" title="Cart">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </button>
+            <button class="icon-btn" id="btnProfile" type="button" title="Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </button>
+            <div id="navUser" class="brand-pill">Guest</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container" style="padding: 34px 0 60px;">
+        <div class="hero-grid">
+          <section class="hero-card" style="padding:0; overflow:hidden;">
+            <div style="display:grid; grid-template-rows: 1fr; min-height: 420px; background: linear-gradient(135deg, rgba(17,24,39,0.06), rgba(249,115,22,0.10));">
+              <div style="padding: 24px; display:flex; flex-direction:column; justify-content:end; gap:10px;">
+                <div class="brand-pill" style="width:fit-content;">Luxury Login</div>
+                <h1 class="h1" style="margin:0;">Welcome back.</h1>
+                <p class="sub">Sign in to shop premium pieces, or create an account to begin your collection.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="hero-card">
+            <div class="section-head">
+              <h2 class="section-title" id="formTitle">Login</h2>
+              <button class="btn" id="toggleMode" type="button">Switch to Signup</button>
+            </div>
+
+            <form class="form" id="authForm">
+              <div class="field">
+                <div class="label">Name</div>
+                <input class="input" id="name" placeholder="Your name" autocomplete="name" />
+              </div>
+              <div class="field">
+                <div class="label">Email</div>
+                <input class="input" id="email" type="email" placeholder="you@sira.com" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <div class="label">Password</div>
+                <input class="input" id="password" type="password" placeholder="••••••••" autocomplete="current-password" required />
+              </div>
+              <div class="field" id="roleWrap">
+                <div class="label">Role</div>
+                <select id="role" class="input">
+                  <option value="buyer" selected>Buyer</option>
+                  <option value="owner">Owner</option>
+                </select>
+              </div>
+
+              <button class="btn btn-primary" id="submitBtn" type="submit">Login</button>
+            </form>
+
+            <p class="section-note" style="margin-top: 12px;">After login you’ll be redirected automatically based on your role.</p>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="/shared.js"></script>
+    <script src="/login.js"></script>
+  </body>
+</html>
